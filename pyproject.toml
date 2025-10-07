@@ -1,0 +1,14 @@
+[project]
+name = "pupedit"
+version = "0.1.0"
+description = "puppygirl terminal editor made with prompt_toolkit"
+readme= "README.md"
+authors = [{name="Elizabeth", email="sariel.x39@gmail.com"}]
+dependencies = ["click", "prompt_toolkit", "pyperclip", "pygments"]
+
+[project.scripts]
+pupedit = "pupedit.pupedit:editor"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
